@@ -3,108 +3,96 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Professora 2026 | Arte & Educação Digital</title>
+    <title>Empatia & Tecnologia | Projetos Acessíveis</title>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <header class="navbar">
-        <div class="container">
-            <a href="index.html" class="logo">Profª <span>Gabi</span></a>
-            <nav>
-                <ul class="nav-links">
-                    <li><a href="index.html#sobre">Sobre</a></li>
-                    <li><a href="index.html#artigos">Artigos</a></li>
-                </ul>
-            </nav>
+    <!-- Link para pular direto para o conteúdo (Essencial para navegação via Teclado) -->
+    <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+    <header role="banner">
+        <div class="logo">
+            <a href="index.html" aria-label="Página Inicial - Empatia Tech">
+                <span>Empatia</span>Tech
+            </a>
         </div>
+        <nav aria-label="Navegação Principal">
+            <ul>
+                <li><a href="index.html" aria-current="page">Início</a></li>
+                <li><a href="#artigos">Artigos</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+            </ul>
+        </nav>
     </header>
 
-    <section id="sobre" class="hero-section">
-        <div class="container hero-grid">
-            <div class="hero-content">
-                <span class="badge">Arte & Educação Digital .2026</span>
-                <h1>O Futuro da Criatividade na Sala de Aula</h1>
-                <p>Explorando a fusão de telas interativas, inteligência artificial e cultura maker no ensino público visual.</p>
-                <a href="#artigos" class="btn-primary">Ver Publicações</a>
-            </div>
-            <div class="profile-img-container">
-                <img src="professora.png" alt="Professora de Arte Digital" class="profile-img">
-            </div>
-        </div>
-    </section>
+    <main id="main-content">
+        <!-- Seção Hero -->
+        <section class="hero" aria-labelledby="hero-title">
+            <h1 id="hero-title">Empatia no Futuro Digital</h1>
+            <p>Construindo pontes entre a tecnologia, a educação e a inclusão humana através do design acessível.</p>
+            <a href="#artigos" class="btn-primary">Explorar Projetos</a>
+        </section>
 
-    <section id="artigos" class="blog-section">
-        <div class="container">
-            <h2 class="section-title">Publicações & Explicações</h2>
-            
-            <div class="blog-grid">
+        <!-- Seção de Cards -->
+        <section id="artigos" class="cards-container" aria-labelledby="artigos-title">
+            <h2 id="artigos-title" class="section-title">Artigos em Destaque</h2>
 
-                <!-- Card 1 -> artigo-ia.html -->
-                <article class="blog-card">
-                    <img src="https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?auto=format&fit=crop&q=80&w=600" class="card-img" alt="IA na arte">
-                    <div class="card-content">
-                        <span class="card-tag">Inteligência Artificial</span>
-                        <h3>Prompt Art na Escola: Guia Prático</h3>
-                        <p>Entenda como os alunos estão combinando técnicas clássicas e comandos generativos.</p>
-                        <div class="card-footer">
-                            <a href="artigo-ia.html" class="btn-read">Ler Explicação Completa →</a>
-                            <button class="like-btn" onclick="curtir(this)">❤️ <span class="count">18</span></button>
-                        </div>
+            <div class="cards-grid">
+                <!-- Card 1 -->
+                <article class="card">
+                    <span class="card-tag">Educação</span>
+                    <h3>Prompt Art na Escola</h3>
+                    <p>Como o uso consciente de inteligência artificial pode estimular a criatividade e a empatia na sala de aula.</p>
+                    
+                    <div class="card-footer">
+                        <a href="artigo-ia.html" class="btn-read">
+                            Ler Explicação Completa <span class="sr-only">sobre Prompt Art na Escola</span>
+                            <span aria-hidden="true">&rarr;</span>
+                        </a>
+                        
+                        <button class="like-btn" aria-label="Curtir este artigo. Atual 18 curtidas" onclick="curtir(this)">
+                            <span aria-hidden="true">❤️</span> 
+                            <span class="count">18</span>
+                        </button>
                     </div>
                 </article>
 
-                <!-- Card 2 -> artigo-maker.html -->
-                <article class="blog-card">
-                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=600" class="card-img" alt="Cultura Maker">
-                    <div class="card-content">
-                        <span class="card-tag">Cultura Maker</span>
-                        <h3>Esculturas Digitais e Lixo Eletrônico</h3>
-                        <p>Como transformamos hardware obsoleto em instalações artísticas com luzes LED.</p>
-                        <div class="card-footer">
-                            <a href="artigo-maker.html" class="btn-read">Ler Explicação Completa →</a>
-                            <button class="like-btn" onclick="curtir(this)">❤️ <span class="count">24</span></button>
-                        </div>
+                <!-- Card 2 -->
+                <article class="card">
+                    <span class="card-tag">Acessibilidade</span>
+                    <h3>Design Universal</h3>
+                    <p>Por que a acessibilidade web beneficia todos os usuários e como aplicar a WCAG na prática visual.</p>
+                    
+                    <div class="card-footer">
+                        <a href="#" class="btn-read">
+                            Ler Explicação Completa <span class="sr-only">sobre Design Universal</span>
+                            <span aria-hidden="true">&rarr;</span>
+                        </a>
+                        
+                        <button class="like-btn" aria-label="Curtir este artigo. Atual 42 curtidas" onclick="curtir(this)">
+                            <span aria-hidden="true">❤️</span> 
+                            <span class="count">42</span>
+                        </button>
                     </div>
                 </article>
-
-                <!-- Card 3 -> artigo-cronica.html -->
-                <article class="blog-card">
-                    <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&q=80&w=600" class="card-img" alt="Arte abstrata">
-                    <div class="card-content">
-                        <span class="card-tag">Reflexão 2026</span>
-                        <h3>O Colete Cinza no Universo Colorido</h3>
-                        <p>Uma reflexão sobre a rotina docente e o contraste da tecnologia com a essência do ensino.</p>
-                        <div class="card-footer">
-                            <a href="artigo-cronica.html" class="btn-read">Ler Explicação Completa →</a>
-                            <button class="like-btn" onclick="curtir(this)">❤️ <span class="count">42</span></button>
-                        </div>
-                    </div>
-                </article>
-
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <footer>
-        <div class="container">
-            <p>&copy; 2026 - Profª Gabi | Blog de Arte & Tecnologia Educacional.</p>
-        </div>
+    <footer role="contentinfo">
+        <p>&copy; 2026 Empatia Tech - Desenvolvido com foco em acessibilidade e inclusão.</p>
     </footer>
 
     <script>
-        function curtir(btn) {
-            let countSpan = btn.querySelector('.count');
-            let num = parseInt(countSpan.innerText);
+        function curtir(button) {
+            const countSpan = button.querySelector('.count');
+            let currentLikes = parseInt(countSpan.textContent);
+            currentLikes++;
+            countSpan.textContent = currentLikes;
             
-            if (!btn.classList.contains('liked')) {
-                btn.classList.add('liked');
-                countSpan.innerText = num + 1;
-            } else {
-                btn.classList.remove('liked');
-                countSpan.innerText = num - 1;
-            }
+            // Atualiza o texto dinâmico para os leitores de tela
+            button.setAttribute('aria-label', `Curtir este artigo. Atual ${currentLikes} curtidas`);
         }
     </script>
 </body>
