@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professora 2026 | Arte & Educação Digital</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Profª <span>Gabi</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html#sobre">Sobre</a></li>
+                    <li><a href="index.html#artigos">Artigos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="sobre" class="hero-section">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="badge">Arte & Educação Digital .2026</span>
+                <h1>O Futuro da Criatividade na Sala de Aula</h1>
+                <p>Explorando a fusão de telas interativas, inteligência artificial e cultura maker no ensino público visual.</p>
+                <a href="#artigos" class="btn-primary">Ver Publicações</a>
+            </div>
+            <div class="profile-img-container">
+                <img src="professora.png" alt="Professora de Arte Digital" class="profile-img">
+            </div>
+        </div>
+    </section>
+
+    <section id="artigos" class="blog-section">
+        <div class="container">
+            <h2 class="section-title">Publicações & Explicações</h2>
+            
+            <div class="blog-grid">
+
+                <!-- Card 1 -> artigo-ia.html -->
+                <article class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?auto=format&fit=crop&q=80&w=600" class="card-img" alt="IA na arte">
+                    <div class="card-content">
+                        <span class="card-tag">Inteligência Artificial</span>
+                        <h3>Prompt Art na Escola: Guia Prático</h3>
+                        <p>Entenda como os alunos estão combinando técnicas clássicas e comandos generativos.</p>
+                        <div class="card-footer">
+                            <a href="artigo-ia.html" class="btn-read">Ler Explicação Completa →</a>
+                            <button class="like-btn" onclick="curtir(this)">❤️ <span class="count">18</span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 2 -> artigo-maker.html -->
+                <article class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=600" class="card-img" alt="Cultura Maker">
+                    <div class="card-content">
+                        <span class="card-tag">Cultura Maker</span>
+                        <h3>Esculturas Digitais e Lixo Eletrônico</h3>
+                        <p>Como transformamos hardware obsoleto em instalações artísticas com luzes LED.</p>
+                        <div class="card-footer">
+                            <a href="artigo-maker.html" class="btn-read">Ler Explicação Completa →</a>
+                            <button class="like-btn" onclick="curtir(this)">❤️ <span class="count">24</span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 3 -> artigo-cronica.html -->
+                <article class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&q=80&w=600" class="card-img" alt="Arte abstrata">
+                    <div class="card-content">
+                        <span class="card-tag">Reflexão 2026</span>
+                        <h3>O Colete Cinza no Universo Colorido</h3>
+                        <p>Uma reflexão sobre a rotina docente e o contraste da tecnologia com a essência do ensino.</p>
+                        <div class="card-footer">
+                            <a href="artigo-cronica.html" class="btn-read">Ler Explicação Completa →</a>
+                            <button class="like-btn" onclick="curtir(this)">❤️ <span class="count">42</span></button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 - Profª Gabi | Blog de Arte & Tecnologia Educacional.</p>
+        </div>
+    </footer>
+
+    <script>
+        function curtir(btn) {
+            let countSpan = btn.querySelector('.count');
+            let num = parseInt(countSpan.innerText);
+            
+            if (!btn.classList.contains('liked')) {
+                btn.classList.add('liked');
+                countSpan.innerText = num + 1;
+            } else {
+                btn.classList.remove('liked');
+                countSpan.innerText = num - 1;
+            }
+        }
+    </script>
+</body>
+</html>
